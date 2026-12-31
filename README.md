@@ -25,6 +25,8 @@ If you’d like to see more of my work, feel free to visit my personal website [
 | --- | --- | --- |
 | **[Ultimate TS AI Project](https://github.com/MarlenaMakosza/Ultimate-TS-AI-project)** | Production-ready TypeScript template with a strict toolchain: type-aware ESLint, unit and Gherkin tests, mutation testing, quality gates. Made for code written by people and by AI agents | 🚀 Active |
 | **[LLM-God](https://github.com/czhou578/llm-god)** | Desktop app to prompt ChatGPT, Gemini and more at once. I'm the top human contributor after the author – [**11 merged PRs**](https://github.com/czhou578/llm-god/pulls?q=is%3Apr+author%3AMarlenaMakosza) incl. dark mode, CI builds and Copilot support | 🤝 Contributing |
+| **[LiveQuill](https://github.com/MarlenaMakosza/LiveQuill)** | Handwritten notes on an Android tablet, mirrored live to a Linux desktop or a KDE Plasma widget. Offline-first, syncs through a self-hosted server. Kotlin, Compose Desktop | 🚀 Active |
+| **[WayPilot](https://github.com/MarlenaMakosza/WayPilot)** | Local computer-use agent: UI-TARS on llama-server drives the mouse and keyboard on KDE Plasma (Wayland). Python | 🧪 Experiment |
 | **[Character Relationships](https://github.com/MarlenaMakosza/Character-relationships_v2)** | Visualizing relationships between characters, mainly for gamemasters, writers and character builders | 🧪 Experiment |
 | **[Dotfiles](https://github.com/MarlenaMakosza/dotfiles)** | Manjaro / KDE Wayland setup managed with chezmoi. Perfect for disaster recovery procedures | ✅ In use |
 | **[Bingo](https://github.com/MarlenaMakosza/Bingo)** | Browser-based Bingo board with custom phrase packs, built with SvelteKit and Deno | ✅ Finished |
